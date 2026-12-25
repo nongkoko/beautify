@@ -8,7 +8,7 @@ public class Program
 {
     public static void Main(string[] args)
     {
-        var aParser = factory.newCliParser(args);
+        var aParser = factory.newCliParser();
         aParser.registerCommand<string, string>("wrap dengan awal dan akhir", "awal", "akhir", "wrap with").setKeyName("wrapthis");
         aParser.registerCommand("untuk ambil source data dari clipboard", "--clip", "dari clipboard").setKeyName("dariClip");
         aParser.registerCommand("tampilkan dalam bentuk table", commandTriggers: "view as table").setKeyName("asTable");
@@ -20,7 +20,7 @@ public class Program
         aParser.registerCommand<string>("format projection", @"formatnya contoh ""coordinate hasil01,hasil02""", commandTriggers: "dalam format").setKeyName("dalamFormat");
         aParser.registerCommand<string[]>("untuk split source data by a delimiter", "delimiternya, contoh ;", "split", "splitby").setKeyName("split");
 
-        if (aParser.startParsing() == false)
+        if (aParser.startParsing(args) == false)
             return;
 
         var aBuilder = new ServiceCollection();
