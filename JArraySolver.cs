@@ -1,6 +1,5 @@
 ﻿// See https://aka.ms/new-console-template for more information
 using beautify;
-using Newtonsoft.Json.Linq;
 
 internal class JArraySolver(object? dummy, dataSourceSolver _dataSourceSolver)
 {

@@ -1,8 +1,4 @@
-﻿using jomiunsCli;
-using Microsoft.Extensions.DependencyInjection;
-using Newtonsoft.Json.Linq;
-
-namespace beautify;
+﻿namespace beautify;
 
 internal class JObjectSolver(object? dummy, iCLIparser _cliParser)
 {

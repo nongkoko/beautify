@@ -1,6 +1,4 @@
-﻿using jomiunsExtensions;
-
-namespace theTester
+﻿namespace theTester
 {
     [TestClass]
     public sealed class Test1

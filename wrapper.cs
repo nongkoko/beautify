@@ -1,6 +1,4 @@
-﻿using jomiunsCli;
-
-namespace beautify;
+﻿namespace beautify;
 
 internal class wrapper(dataSourceSolver _dataSourceSolver, projectionService _projService)
 {

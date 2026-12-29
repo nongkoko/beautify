@@ -1,7 +1,4 @@
-﻿using jomiunsCli;
-using Newtonsoft.Json.Linq;
-
-namespace beautify;
+﻿namespace beautify;
 
 internal class spreader(dataSourceSolver _dataSourceSolver, iCLIparser _cliParser)
 {

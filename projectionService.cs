@@ -1,6 +1,4 @@
-﻿using jomiunsCli;
-
-namespace beautify;
+﻿namespace beautify;
 
 internal class projectionService(jsonProcess _jsonProces, iCLIparser _cliParser)
 {

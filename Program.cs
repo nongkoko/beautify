@@ -1,8 +1,6 @@
 ﻿// See https://aka.ms/new-console-template for more information
-using beautify;
-using jomiunsCli;
-using Microsoft.Extensions.DependencyInjection;
 using System.Text.RegularExpressions;
+using beautify;
 
 public class Program
 {

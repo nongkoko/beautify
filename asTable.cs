@@ -1,7 +1,4 @@
 ﻿// See https://aka.ms/new-console-template for more information
-using beautify;
-using Newtonsoft.Json.Linq;
-
 internal class asTable(JArraySolver _jArraySolver)
 {
     internal void execute()

@@ -1,7 +1,4 @@
-﻿using jomiunsCli;
-using jomiunsExtensions;
-
-namespace beautify;
+﻿namespace beautify;
 
 internal class dataSourceSolver(object? dummy, iCLIparser _parser)
 {
